@@ -72,7 +72,10 @@ My core stack is **Angular, TypeScript and AWS**: AWS powers both the infrastruc
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1F2937?style=flat&logo=githubactions&logoColor=2088FF)
 ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat&logo=docker&logoColor=2496ED)
 
-**Testing:** Vitest, Playwright and Jest.
+**Testing**<br>
+![Vitest](https://img.shields.io/badge/Vitest-1F2937?style=flat&logo=vitest&logoColor=6E9F18)
+![Playwright](https://img.shields.io/badge/Playwright-1F2937?style=flat&logo=playwright&logoColor=6BBF59)
+![Jest](https://img.shields.io/badge/Jest-1F2937?style=flat&logo=jest&logoColor=E16D8B)
 
 **AI-assisted development:** I design workflows with coding agents, reusable skills, and processes for implementation, review and validation.
 

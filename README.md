@@ -51,18 +51,32 @@ Mi base es **Angular, TypeScript y AWS**: AWS está tanto en la infraestructura 
 
 ## Proyectos
 
-- <img src="./assets/logos/daywave.svg" width="20" height="20" alt=""> **[Daywave](https://github.com/matigaleanodev/daywave-platform)**  
-  Una canción por día, la misma para todos, con una nota breve. Angular en Cloudflare Workers y API serverless en AWS. Se estrena el 1 de enero de 2027 en [daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev).
-- <img src="./assets/logos/modo-playa.svg" width="20" height="20" alt=""> **[Modo Playa](https://github.com/matigaleanodev/modo-playa-platform)**  
-  Catálogo de alojamientos y panel para propietarios sobre una API multi-tenant en AWS Lambda y CDK. El catálogo está publicado en Google Play.
-- <img src="./assets/logos/nora.svg" width="20" height="20" alt=""> **[Nora](https://github.com/matigaleanodev/nora-app)**  
-  App Android para técnicos independientes: presupuestos en PDF y agenda de visitas, sin conexión. Angular Native, Expo y SQLite.
-- <img src="./assets/logos/foodly-notes.svg" width="20" height="20" alt=""> **[Foodly Notes](https://github.com/matigaleanodev/foodly-notes-platform)**  
-  App de recetas con favoritos y listas de compras, publicada en Google Play. Ionic y Angular, con API en AWS Lambda y CDK.
-- <img src="./assets/logos/matinotas.svg" width="20" height="20" alt=""> **[Matinotas](https://github.com/matigaleanodev/matinotas)**  
-  Mi cuaderno personal de notas, con dibujos y anotaciones a mano. Astro, Tailwind y GSAP en [notas.matiasgaleano.dev](https://notas.matiasgaleano.dev).
-- <img src="./assets/logos/arturia.svg" width="20" height="20" alt=""> **[Arturia](https://github.com/matigaleanodev/arturia)**  
-  Asistente personal open source y autoalojable. Cliente web en Angular con respuestas en streaming e inicio de sesión con Cognito.
+<table>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/matigaleanodev/daywave-platform"><img src="./assets/logos/daywave.svg" width="48" height="48" alt="Daywave"></a></td>
+    <td><a href="https://github.com/matigaleanodev/daywave-platform"><b>Daywave</b></a><br>Una canción por día, la misma para todos, con una nota breve. Angular en Cloudflare Workers y API serverless en AWS. Se estrena el 1 de enero de 2027 en <a href="https://daywave.matiasgaleano.dev">daywave.matiasgaleano.dev</a>.</td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/matigaleanodev/modo-playa-platform"><img src="./assets/logos/modo-playa.svg" width="48" height="48" alt="Modo Playa"></a></td>
+    <td><a href="https://github.com/matigaleanodev/modo-playa-platform"><b>Modo Playa</b></a><br>Catálogo de alojamientos y panel para propietarios sobre una API multi-tenant en AWS Lambda y CDK. El catálogo está publicado en Google Play.</td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/matigaleanodev/nora-app"><img src="./assets/logos/nora.svg" width="48" height="48" alt="Nora"></a></td>
+    <td><a href="https://github.com/matigaleanodev/nora-app"><b>Nora</b></a><br>App Android para técnicos independientes: presupuestos en PDF y agenda de visitas, sin conexión. Angular Native, Expo y SQLite.</td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/matigaleanodev/foodly-notes-platform"><img src="./assets/logos/foodly-notes.svg" width="48" height="48" alt="Foodly Notes"></a></td>
+    <td><a href="https://github.com/matigaleanodev/foodly-notes-platform"><b>Foodly Notes</b></a><br>App de recetas con favoritos y listas de compras, publicada en Google Play. Ionic y Angular, con API en AWS Lambda y CDK.</td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/matigaleanodev/matinotas"><img src="./assets/logos/matinotas.svg" width="48" height="48" alt="Matinotas"></a></td>
+    <td><a href="https://github.com/matigaleanodev/matinotas"><b>Matinotas</b></a><br>Mi cuaderno personal de notas, con dibujos y anotaciones a mano. Astro, Tailwind y GSAP en <a href="https://notas.matiasgaleano.dev">notas.matiasgaleano.dev</a>.</td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/matigaleanodev/arturia"><img src="./assets/logos/arturia.svg" width="48" height="48" alt="Arturia"></a></td>
+    <td><a href="https://github.com/matigaleanodev/arturia"><b>Arturia</b></a><br>Asistente personal open source y autoalojable. Cliente web en Angular con respuestas en streaming e inicio de sesión con Cognito.</td>
+  </tr>
+</table>
 
 Mi portfolio y su blog técnico también son un proyecto: la arquitectura completa está en [Portfolio Platform](https://github.com/matigaleanodev/portfolio-platform).
 

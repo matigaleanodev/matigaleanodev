@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Arturia">
+  <rect width="24" height="24" rx="5" fill="#f6f7fb"/>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M12 2.75 19.75 12 12 21.25 4.25 12Z" stroke="#c5a45d" stroke-width="1.4"/>
+    <path d="M12 7v10" stroke="#24458c" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+</svg>

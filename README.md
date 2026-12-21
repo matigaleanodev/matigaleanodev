@@ -72,7 +72,10 @@ Mi base es **Angular, TypeScript y AWS**: AWS está tanto en la infraestructura 
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1F2937?style=flat&logo=githubactions&logoColor=2088FF)
 ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat&logo=docker&logoColor=2496ED)
 
-**Testing:** Vitest, Playwright y Jest.
+**Testing**<br>
+![Vitest](https://img.shields.io/badge/Vitest-1F2937?style=flat&logo=vitest&logoColor=6E9F18)
+![Playwright](https://img.shields.io/badge/Playwright-1F2937?style=flat&logo=playwright&logoColor=6BBF59)
+![Jest](https://img.shields.io/badge/Jest-1F2937?style=flat&logo=jest&logoColor=E16D8B)
 
 **IA aplicada al desarrollo:** diseño flujos de trabajo con agentes de código, skills reutilizables y procesos de implementación, revisión y validación.
 

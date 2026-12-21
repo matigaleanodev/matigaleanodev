@@ -23,14 +23,18 @@ Desarrollé Smartsen y SmartIOT, aplicaciones de control y monitoreo de disposit
 
 ## Proyectos
 
-| | |
-| --- | --- |
-| 🎵 **[Daywave](https://github.com/matigaleanodev/daywave-platform)** | Una canción por día, la misma para todos, con una nota breve. Angular en Cloudflare Workers y API serverless en AWS. Se estrena el 1 de enero de 2027 en [daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev). |
-| 🏖️ **[Modo Playa](https://github.com/matigaleanodev/modo-playa-platform)** | Catálogo de alojamientos y panel para propietarios sobre una API multi-tenant en AWS Lambda y CDK. El catálogo está publicado en Google Play. |
-| 🧰 **[Nora](https://github.com/matigaleanodev/nora-app)** | App Android para técnicos independientes: presupuestos en PDF y agenda de visitas, sin conexión. Angular Native, Expo y SQLite. |
-| 🍃 **[Foodly Notes](https://github.com/matigaleanodev/foodly-notes-platform)** | App de recetas con favoritos y listas de compras, publicada en Google Play. Ionic y Angular, con API en AWS Lambda y CDK. |
-| ✏️ **[Matinotas](https://github.com/matigaleanodev/matinotas)** | Mi cuaderno personal de notas, con dibujos y anotaciones a mano. Astro, Tailwind y GSAP en [notas.matiasgaleano.dev](https://notas.matiasgaleano.dev). |
-| 🤖 **[Arturia](https://github.com/matigaleanodev/arturia)** | Asistente personal open source y autoalojable. Cliente web en Angular con respuestas en streaming e inicio de sesión con Cognito. |
+- 🎵 **[Daywave](https://github.com/matigaleanodev/daywave-platform)**  
+  Una canción por día, la misma para todos, con una nota breve. Angular en Cloudflare Workers y API serverless en AWS. Se estrena el 1 de enero de 2027 en [daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev).
+- 🏖️ **[Modo Playa](https://github.com/matigaleanodev/modo-playa-platform)**  
+  Catálogo de alojamientos y panel para propietarios sobre una API multi-tenant en AWS Lambda y CDK. El catálogo está publicado en Google Play.
+- 🧰 **[Nora](https://github.com/matigaleanodev/nora-app)**  
+  App Android para técnicos independientes: presupuestos en PDF y agenda de visitas, sin conexión. Angular Native, Expo y SQLite.
+- 🍃 **[Foodly Notes](https://github.com/matigaleanodev/foodly-notes-platform)**  
+  App de recetas con favoritos y listas de compras, publicada en Google Play. Ionic y Angular, con API en AWS Lambda y CDK.
+- ✏️ **[Matinotas](https://github.com/matigaleanodev/matinotas)**  
+  Mi cuaderno personal de notas, con dibujos y anotaciones a mano. Astro, Tailwind y GSAP en [notas.matiasgaleano.dev](https://notas.matiasgaleano.dev).
+- 🤖 **[Arturia](https://github.com/matigaleanodev/arturia)**  
+  Asistente personal open source y autoalojable. Cliente web en Angular con respuestas en streaming e inicio de sesión con Cognito.
 
 Mi portfolio y su blog técnico también son un proyecto: la arquitectura completa está en [Portfolio Platform](https://github.com/matigaleanodev/portfolio-platform).
 

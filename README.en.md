@@ -23,14 +23,18 @@ I built Smartsen and SmartIOT, device control and monitoring applications for cl
 
 ## Projects
 
-| | |
-| --- | --- |
-| 🎵 **[Daywave](https://github.com/matigaleanodev/daywave-platform)** | One song a day, the same for everyone, with a short note. Angular on Cloudflare Workers and a serverless API on AWS. Launches on January 1, 2027 at [daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev). |
-| 🏖️ **[Modo Playa](https://github.com/matigaleanodev/modo-playa-platform)** | Vacation rental catalog and owner dashboard on a multi-tenant API built with AWS Lambda and CDK. The catalog is published on Google Play. |
-| 🧰 **[Nora](https://github.com/matigaleanodev/nora-app)** | Android app for independent technicians: PDF estimates and visit scheduling, fully offline. Angular Native, Expo and SQLite. |
-| 🍃 **[Foodly Notes](https://github.com/matigaleanodev/foodly-notes-platform)** | Recipe app with favorites and shopping lists, published on Google Play. Ionic and Angular, with an API on AWS Lambda and CDK. |
-| ✏️ **[Matinotas](https://github.com/matigaleanodev/matinotas)** | My personal notebook, with hand-drawn sketches and annotations. Astro, Tailwind and GSAP at [notas.matiasgaleano.dev](https://notas.matiasgaleano.dev). |
-| 🤖 **[Arturia](https://github.com/matigaleanodev/arturia)** | Open-source, self-hosted personal assistant. Angular web client with streamed replies and Cognito sign-in. |
+- 🎵 **[Daywave](https://github.com/matigaleanodev/daywave-platform)**  
+  One song a day, the same for everyone, with a short note. Angular on Cloudflare Workers and a serverless API on AWS. Launches on January 1, 2027 at [daywave.matiasgaleano.dev](https://daywave.matiasgaleano.dev).
+- 🏖️ **[Modo Playa](https://github.com/matigaleanodev/modo-playa-platform)**  
+  Vacation rental catalog and owner dashboard on a multi-tenant API built with AWS Lambda and CDK. The catalog is published on Google Play.
+- 🧰 **[Nora](https://github.com/matigaleanodev/nora-app)**  
+  Android app for independent technicians: PDF estimates and visit scheduling, fully offline. Angular Native, Expo and SQLite.
+- 🍃 **[Foodly Notes](https://github.com/matigaleanodev/foodly-notes-platform)**  
+  Recipe app with favorites and shopping lists, published on Google Play. Ionic and Angular, with an API on AWS Lambda and CDK.
+- ✏️ **[Matinotas](https://github.com/matigaleanodev/matinotas)**  
+  My personal notebook, with hand-drawn sketches and annotations. Astro, Tailwind and GSAP at [notas.matiasgaleano.dev](https://notas.matiasgaleano.dev).
+- 🤖 **[Arturia](https://github.com/matigaleanodev/arturia)**  
+  Open-source, self-hosted personal assistant. Angular web client with streamed replies and Cognito sign-in.
 
 My portfolio and its technical blog are a project too: the full architecture is documented in [Portfolio Platform](https://github.com/matigaleanodev/portfolio-platform).
 
